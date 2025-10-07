@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../core/services/auth_service.dart';
+import '../core/services/record_service.dart';
 import '../screens/home_screen.dart';
 
 class LoginScreen extends StatefulWidget {
